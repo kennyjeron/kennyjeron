@@ -2,9 +2,11 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003322,100:00FF99&height=200&section=header&text=KENNY%20JERON&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Builder%20%7C%20Innovator&descSize=18&descAlignY=55"/>
 
+<a href="https://kennyjeron.github.io/"><strong>🌐 Visit my Portfolio — Kenny Jeron M.</strong></a>
+<br/><br/>
 <a href="https://github.com/kennyjeron">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=00FF99&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Developer;Software+Developer;Building+Real+World+Solutions;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Products" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=00FF99&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Student;Aspiring+Software+Developer;Building+Real+World+Solutions;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Products" />
 
 </a>
 
@@ -16,7 +18,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a developer passionate about technology, software engineering, AI and building digital products that solve real-world problems.
+I'm **Kenny Jeron M.**, an Artificial Intelligence and Data Science student from Kanniyakumari, Tamil Nadu, India, interested in software engineering, web development and AI.
+
+**Portfolio:** https://kennyjeron.github.io/
 
 - 🚀 Building innovative software projects
 - 🧠 Exploring Artificial Intelligence & Data Science
